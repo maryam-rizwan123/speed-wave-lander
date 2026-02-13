@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="./output.css" />
+
+  <link rel="stylesheet" href="./jquery_ui/jquery-ui.css" />
+  <link rel="stylesheet" href="./jquery_ui/jquery-ui.structure.css" />
+  <link rel="stylesheet" href="./jquery_ui/jquery-ui.theme.css" />
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    crossorigin="anonymous">
+  </script>
+  <script src="./jquery_ui/jquery-ui.js"></script>
+
+  <title>Calculator</title>
+</head>
+  <body>
+    <h1 class="text-center mx-auto text-5xl font-bold p-8">Calculator</h1>
+    <div class="mx-auto bg-gray-600 py-14 px-7 w-[630px] rounded-4xl">
+      <div id="display" class="bg-amber-100 p-6 rounded-2xl text-right text-3xl font-mono">0123456789</div>
+
+      <div class="grid grid-cols-5 gap-6 my-6 mx-2">
+        <button class="clear bg-white px-4 py-6 text-xl font-semibold rounded-2xl">C</button>
+        <button class="clear-entry bg-white px-4 py-6 text-xl font-semibold rounded-2xl">CE</button>
+        <button class="back bg-white px-4 py-6 text-xl font-semibold rounded-2xl">Back</button>
+        <button class="pm bg-white px-4 py-6 text-xl font-semibold rounded-2xl">+/−</button>
+        <button class="operator bg-white px-4 py-6 text-xl font-semibold rounded-2xl">%</button>
+      </div>
+
+      <div class="grid grid-cols-5 gap-6 my-6 mx-2">
+        <button class="butn bg-white px-4 py-6 text-xl font-semibold rounded-2xl">7</button>
+        <button class="butn bg-white px-4 py-6 text-xl font-semibold rounded-2xl">8</button>
+        <button class="butn bg-white px-4 py-6 text-xl font-semibold rounded-2xl">9</button>
+        <button class="divide bg-white px-4 py-6 text-xl font-semibold rounded-2xl">/</button>
+        <button class="squarert bg-white px-4 py-6 text-xl font-semibold rounded-2xl">sqrt</button>
+      </div>
+      <div class="grid grid-cols-5 gap-6 my-6 mx-2">
+        <button class="butn bg-white px-4 py-6 text-xl font-semibold rounded-2xl">4</button>
+        <button class="butn bg-white px-4 py-6 text-xl font-semibold rounded-2xl">5</button>
+        <button class="butn bg-white px-4 py-6 text-xl font-semibold rounded-2xl">6</button>
+        <button class="multi bg-white px-4 py-6 text-xl font-semibold rounded-2xl">*</button>
+        <button class="ex bg-white px-4 py-6 text-xl font-semibold rounded-2xl">1/x</button>
+      </div>
+      <div class="grid grid-cols-5 gap-6 my-6 mx-2">
+        <button class="butn bg-white px-4 py-6 text-xl font-semibold rounded-2xl">1</button>
+        <button class="butn bg-white px-4 py-6 text-xl font-semibold rounded-2xl">2</button>
+        <button class="butn bg-white px-4 py-6 text-xl font-semibold rounded-2xl">3</button>
+        <button class="minus bg-white px-4 py-6 text-xl font-semibold rounded-2xl">-</button>
+        <button class="pi bg-white px-4 py-6 text-xl font-semibold rounded-2xl">pi</button>
+      </div>
+      <div class="grid grid-cols-5 gap-6 my-6 mx-2">
+        <button class="butn bg-white px-4 py-6 text-xl font-semibold rounded-2xl">0</button>
+        <button class="decimal bg-white px-4 py-6 text-xl font-semibold rounded-2xl">.</button>
+        <button class="plus bg-white px-4 py-6 text-xl font-semibold rounded-2xl">+</button>
+        <button class="equal bg-white px-4 py-6 text-xl font-semibold rounded-2xl col-span-2">=</button>
+      </div>
+
+    </div>
+    </div>
+
+    <!-- <div id="div1" class="bg-violet-500 w-60 h-60 ">
+      <p>this is div</p>
+    </div> -->
+
+    <h1>form events</h1><br>
+    <form action="" id="sform">
+      <label for="">Name</label>
+      <input class="border-2" type="email" id="sname"><br><br>
+
+      <label for="">Class</label>
+      <input class="border-2" type="text" id="sclass"><br><br>
+
+      <label for="">Country</label>
+      <select class="border-2" id="scountry">
+        <option value="pakistan">Pakistan</option>
+        <option value="canada">Canada</option>
+        <option value="Itly">Italy</option>
+        <option value="spain">Spain</option>
+        <option value="brazil">Brazil</option>
+      </select>
+      <br><br>
+      <input class="border-2 p-2 bg-violet-100" type="submit">
+    </form>
+
+    <script>
+
+
+
+
+
+
+
+$(document).ready(function () {
+
+
+$("#sname, #sclass,#scountry").focus(function(){
+  $(this).addClass("bg-gray-200")
+})
+$("#sname, #sclass,#scountry").blur(function(){
+  $(this).addClass("bg-gray-200")
+})
+
+// $("body").keypress(function(){
+//   $(this).addClass("bg-violet-200")
+// })
+// $("body").keyup(function(){
+//   $(this).addClass("bg-blue-200")
+// })
+// $("body").keydown(function(){
+//   $(this).addClass("bg-blue-600")
+// })
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//   let result = 0;
+//   let prevEntry = 0;
+//   let operation = null;
+//   let currentEntry = '0';
+
+//   function updateScreen(value) {
+//     $("#display").html(value.toString().substring(0, 10));
+//   }
+
+//   function isNumber(value) {
+//     return !isNaN(value);
+//   }
+
+//   function isOperator(value) {
+//     return value === '+' || value === '-' || value === '*' || value === '/';
+//   }
+//   function operate(a, b, operation) {
+//     a = parseFloat(a);
+//     b = parseFloat(b);
+//     if (operation === '+') return a + b;
+//     if (operation === '-') return a - b;
+//     if (operation === '*') return a * b;
+//     if (operation === '/') return a / b;
+//     return b;
+//   }
+
+//   updateScreen(currentEntry);
+
+  
+//   $(".butn, .decimal, .plus, .minus, .multi, .divide, .equal, .clear, .clear-entry, .back, .pm, .operator, .squarert, .ex, .pi").click(function () {
+//     let buttonpressed = $(this).html();
+
+//     if (buttonpressed === "C") {
+//       prevEntry = 0;
+//       operation = null;
+//       currentEntry = '0';
+//     }
+//     else if (buttonpressed === "CE") {
+//       currentEntry = '0';
+//     }
+//     else if (buttonpressed === "Back") {
+//       currentEntry = currentEntry.substring(0, currentEntry.length - 1) || '0';
+//     }
+//     else if (buttonpressed === "+/−") {
+//       currentEntry = (parseFloat(currentEntry) * -1).toString();
+//     }
+//     else if (buttonpressed === ".") {
+//       if (!currentEntry.includes(".")) currentEntry += '.';
+//     }
+//     else if (isNumber(buttonpressed)) {
+//       currentEntry = currentEntry === '0' ? buttonpressed : currentEntry + buttonpressed;
+//     }
+//     else if (isOperator(buttonpressed)) {
+//       prevEntry = parseFloat(currentEntry);
+//       operation = buttonpressed;
+//       currentEntry = '0';
+//     }
+//     else if (buttonpressed === "%") {
+//      currentEntry = currentEntry/100;
+//     }
+//     else if (buttonpressed === "sqrt") {
+//       currentEntry = Math.sqrt(currentEntry);
+//     }
+//     else if (buttonpressed === "1/x") {
+//       currentEntry = 1 / currentEntry;
+//     }
+//     else if (buttonpressed === "pi") {
+//       currentEntry = Math.PI.toString();
+//     }
+//     else if (buttonpressed === "=") {
+//       if (operation) {
+//         currentEntry = operate(prevEntry, currentEntry, operation).toString();
+//         operation = null;
+//         prevEntry = 0;
+//       }
+//     }
+
+//     updateScreen(currentEntry);
+// });
+
+});
+</script>
+
+  </body>
+</html>

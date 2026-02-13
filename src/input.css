@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Chewy&display=swap');
+@theme {
+  --font-chewy: "Chewy", cursive; 
+}
+@theme inline{
+--color-primary-dark: #3ab7bf;
+--color-primary-dark1: #78dcca;
+--color-sky: #F0F9FF;
+--color-customsky: #BAE6FD;
+--color-navyblue-800: #000000;
+--color-navyblue-900: #083344;
+--color-cyan-700: #0E7490;
+--color-customgray: #F0F9FF;
+--color-red :#CF0000;
+--color-blackish: #000;
+--color-dark-heading: #0E7490;
+--color-halfwhite: #FFFFFF;
+--color-blue: #22D3EE;
+--color-gray2:#808080;
+--color-cgreen:#1BBA86;
+
+
+}
+
+.btn{
+    @apply flex  px-3 py-2 rounded-lg hover:text-blue-600 hover:bg-blue-50
+}
+
+.btn2{
+    @apply bg-blue-500 text-white px-3 py-1.5 rounded-md text-sm hover:bg-blue-400
+}
+.btn3{
+    @apply border border-gray-300 px-3 py-1.5 rounded-md text-sm hover:bg-gray-200
+}
+
+.btn_style{
+    @apply font-semibold text-lg text-white hover:text-blue-300 hover:translate-y-0.5
+}
+.first_btn{
+    @apply bg-blue-800 px-4 py-2 text-white rounded-2xl hover:bg-blue-400  hover:translate-y-1 transition duration-100
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  80% {
+    transform: scale(1.05);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.btn-animated {
+  animation: popIn 0.5s ease-out;
+}
+
+@keyframes effect {
+
+
+  10% {
+    transform: translateY(-200px);
+    background-color: blueviolet;
+  }
+
+  30% {
+    transform: translateY(-150px);
+    background-color: rgb(193, 80, 161);
+
+  }
+
+  50% {
+    transform: translateY(-100px);
+    background-color: rgb(75, 175, 76);
+  }
+
+  70% {
+    transform: translateY(-50px);
+    background-color: rgb(147, 112, 180);
+  }
+
+  90% {
+    transform: translateY(-20px);
+    background-color: rgb(73, 152, 188);
+  }
+
+
+}
+
+.btn2-animated {
+  animation: effect 0.5s ease-in;
+}

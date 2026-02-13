@@ -1,0 +1,352 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Company — Services</title>
+    <link href="/src/output.css" rel="stylesheet" />
+  </head>
+
+  <body class="bg-blue-200 min-h-screen">
+    <header class="sticky top-0 z-50 bg-blue-950 bg-opacity-95 backdrop-blur-sm shadow transition-shadow duration-200">
+      <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3">
+        <div class="flex items-center">
+          <img
+            class="w-16"
+            src="data:image/jpeg;base64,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"
+            alt="logo"
+          />
+        </div>
+
+        <nav class="hidden md:flex gap-7 pt-2 pl-6">
+          <a class="btn_style" href="#">Home</a>
+          <details class="relative">
+            <summary class="btn_style flex items-center gap-2">
+              Services
+              <svg class="w-4 h-4 ml-2 chev transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </summary>
+            <div class="absolute bg-blue-950 text-white shadow-lg rounded mt-2 right-0 w-48 z-50">
+              <a class="block px-4 py-2 text-sm hover:bg-blue-300 hover:text-black" href="#">Web Development</a>
+              <a class="block px-4 py-2 text-sm hover:bg-blue-300 hover:text-black" href="#">SEO</a>
+              <a class="block px-4 py-2 text-sm hover:bg-blue-300 hover:text-black" href="#">App Development</a>
+            </div>
+          </details>
+          <a class="btn_style" href="#">Contact</a>
+          <a class="btn_style" href="#">About</a>
+        </nav>
+
+        <button class="hidden md:inline-block first_btn">Sign In</button>
+
+        <button id="menuBtn" class="md:hidden p-2 text-blue-300">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div id="mobileMenu" class="inset-0 z-50 hidden md:hidden">
+      <div id="backdrop" class="absolute inset-0 bg-black/50"></div>
+      <div class="absolute top-0 left-0 w-full bg-white shadow-xl">
+        <div class="flex justify-end px-4 py-4 border-b">
+          <button id="closeMenu" class="text-2xl">&times;</button>
+        </div>
+        <nav class="divide-y">
+          <a href="#" class="block px-4 py-4 text-lg">Home</a>
+          <details>
+            <summary class="px-4 py-4 text-lg cursor-pointer flex justify-between">
+              Services
+              <svg class="w-4 h-4 chev transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </summary>
+            <div>
+              <a href="#" class="block px-6 py-3">Web Development</a>
+              <a href="#" class="block px-6 py-3">SEO</a>
+              <a href="#" class="block px-6 py-3">App Development</a>
+            </div>
+          </details>
+          <a href="#" class="block px-4 py-4 text-lg">Contact</a>
+          <a href="#" class="block px-4 py-4 text-lg">About</a>
+        </nav>
+      </div>
+    </div>
+
+    <section class="bg-blue-100 pb-10">
+      <div>
+        <h1 class="text-center font-bold text-3xl pt-24">Mountain Lovers</h1>
+        <p id="section_para" class="text-center p-6 px-30 text-sm">
+          For mountain and nature lovers, our travel agency offers unique experiences in Afghanistan and Tajikistan. Both countries are rich in unspoiled nature, breathtaking mountain scenery, and a
+          rich culture. In Afghanistan, you can explore the majestic Hindu-Kush Mountains, where you'll be surrounded by the beauty of nature and the hospitality of the locals. Tajikistan, with its
+          spectacular Pamir Mountains, offers challenging treks and the opportunity to discover traditional villages. Our travel experts will help you create an unforgettable trip full of adventure
+          and discovery in these fascinating regions.
+        </p>
+        <div class="text-center">
+          <a href="#" onclick="showtext()" class="first_btn cursor-pointer">SEE MORE</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="w-full max-w-6xl mx-auto">
+      <div class="flex items-center justify-center gap-2 py-10">
+        <h1 class="text-center text-4xl font-bold animate-pulse mt-14">EXPLORE OUR SERVICES</h1>
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-6 h-6 motion-safe:animate-bounce">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25 12 21m0 0-3.75-3.75M12 21V3" />
+        </svg>
+      </div>
+
+      <div id="grid1" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 p-8 gap-6">
+        <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+          <img
+            class="h-44 w-full object-cover rounded-t-2xl scale-"
+            src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGFwcCUyMGRldmVsb3BtZW50fGVufDB8fDB8fHww"
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">App Development</h1>
+            <p>Explore the world with us</p>
+            <button class="first_btn cursor-pointer mt-4">Explore</button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+          <img
+            class="h-44 w-full object-cover rounded-t-2xl scale-"
+            src="https://plus.unsplash.com/premium_photo-1678565879444-f87c8bd9f241?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8d2ViJTIwZGV2ZWxvcG1lbnR8ZW58MHx8MHx8fDA%3D"
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">Web Development</h1>
+            <p>Explore the world with us</p>
+            <button class="first_btn cursor-pointer mt-4">Explore</button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+          <img
+            class="h-44 w-full object-cover rounded-t-2xl scale-"
+            src="https://media.istockphoto.com/id/2217583468/photo/magnifying-glass-search-optimization.webp?a=1&b=1&s=612x612&w=0&k=20&c=GNRBCCJE5iVKu8SOyXlMQsDhGt_XMj00NERjueDppZw="
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">SEO</h1>
+            <p>Explore the world with us</p>
+            <button class="first_btn cursor-pointer mt-4">Explore</button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+          <img
+            class="h-44 w-full object-cover rounded-t-2xl scale-"
+            src="https://plus.unsplash.com/premium_photo-1683980578016-a1f980719ec2?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8bWFya2V0aW5nfGVufDB8fDB8fHww"
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">Marketing</h1>
+            <p>Explore the world with us</p>
+            <button class="first_btn cursor-pointer mt-4">Explore</button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+          <img
+            class="h-44 w-full object-cover rounded-t-2xl scale-"
+            src="https://media.istockphoto.com/id/2169040419/photo/ux-ui-designers-discussing-and-brainstorming-on-wireframes-for-a-website-and-mobile-app.webp?a=1&b=1&s=612x612&w=0&k=20&c=FzAQ2MTOxTCa1sTRfwAQ7tD1nCu8Em_0Xz8i4Mo5JKM="
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">Web Design</h1>
+            <p>Explore the world with us</p>
+            <button class="first_btn cursor-pointer mt-4">Explore</button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+          <img
+            class="h-44 w-full object-cover rounded-t-2xl scale-"
+            src="https://images.unsplash.com/photo-1648091855145-73b112984e19?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8YW1hem9ufGVufDB8fDB8fHww"
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">Amazon</h1>
+            <p>Explore the world with us</p>
+            <button class="first_btn cursor-pointer mt-4">Explore</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section id="about" class="bg-white py-12 mt-10">
+      <div class="max-w-7xl mx-auto px-4 md:flex md:items-center md:gap-8">
+        <div class="md:w-1/2">
+          <h2 class="text-3xl font-extrabold text-blue-950 mb-4">About Us</h2>
+          <p class="text-gray-700 mb-4">
+            We are a small team passionate about building thoughtful, accessible web experiences. Our services focus on clean design, performance, and measurable results.
+          </p>
+          <p class="text-gray-600 mb-6">With years of experience across web and mobile, we partner with clients to deliver products that people love to use.</p>
+          <a href="#" class="inline-block first_btn">Learn More</a>
+        </div>
+
+        <div class="md:w-1/2 mt-6 md:mt-0">
+          <img
+            src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8YWJvdXQlMjB1c3xlbnwwfHwwfHx8MA%3D%3D"
+            class="w-full rounded-lg shadow-lg object-cover h-64 md:h-80"
+          />
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <div class="flex justify-center items-center bg-blue-200 text-white  p-10">
+    <div class="w-[70%] space-y-2">
+
+        <div class="rounded-lg overflow-hidden">
+            <button class="w-full p-6 font-bold bg-blue-950 flex justify-between items-center" onclick="toggleItem(this)">
+                <h1>App Development</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 transition-transform icon">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+            <div class="content hidden bg-blue-100 p-8 text-xl text-white">
+                <p>Building software programs specifically designed to run on mobile devices like iPhones and Androids.</p>
+            </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden">
+            <button class="w-full p-6 font-bold bg-blue-950 flex justify-between items-center" onclick="toggleItem(this)">
+                <h1>Web Development</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 transition-transform icon">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+            <div class="content hidden bg-blue-100 p-8 text-lg">
+                <p>The "under-the-hood" coding and programming that makes a website function and stay online.</p>
+            </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden">
+            <button class="w-full p-6 font-bold bg-blue-950 flex justify-between items-center" onclick="toggleItem(this)">
+                <h1>SEO</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 transition-transform icon">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+            <div class="content hidden bg-blue-100 p-8 text-lg">
+                <p>Optimizing your website so that it appears higher in Google search results when people look for your services.</p>
+            </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden">
+            <button class="w-full p-6 font-bold bg-blue-950 flex justify-between items-center" onclick="toggleItem(this)">
+                <h1>Web Design</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 transition-transform icon">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+            <div class="content hidden bg-blue-100 p-8 text-lg">
+                <p>The creative process of planning how a website looks, including its layout, colors, and user experience.</p>
+            </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden">
+            <button class="w-full p-6 font-bold bg-blue-950 flex justify-between items-center" onclick="toggleItem(this)">
+                <h1>Amazon</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 transition-transform icon">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+            <div class="content hidden bg-blue-100 p-8 text-lg">
+                <p>A massive global platform used for e-commerce, cloud computing, and digital streaming.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+
+
+
+    <footer class="bg-blue-950 text-white py-10 pb-20 md:pb-10 px-4">
+      <div class="container mx-auto text-center">
+        <p class="text-base font-bold mb-4">Copyright © 2026 | Drivio All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+      const closeMenu = document.getElementById("closeMenu");
+      const backdrop = document.getElementById("backdrop");
+
+      const hamburger =
+        '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>';
+      const closeIcon =
+        '<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>';
+
+      function openMenu() {
+        mobileMenu.classList.remove("hidden");
+        menuBtn.setAttribute("aria-expanded", "true");
+        menuBtn.innerHTML = closeIcon;
+        document.body.classList.add("overflow-hidden");
+      }
+
+      function closeMenuFn() {
+        mobileMenu.classList.add("hidden");
+        menuBtn.setAttribute("aria-expanded", "false");
+        menuBtn.innerHTML = hamburger;
+        document.body.classList.remove("overflow-hidden");
+      }
+
+      menuBtn.onclick = function () {
+        if (mobileMenu.classList.contains("hidden")) openMenu();
+        else closeMenuFn();
+      };
+
+      closeMenu.onclick = function () {
+        closeMenuFn();
+      };
+      backdrop.onclick = function () {
+        closeMenuFn();
+      };
+
+   
+
+      document.querySelectorAll("details").forEach(function (d) {
+        var icon = d.querySelector(".chev");
+        d.addEventListener("toggle", function () {
+          if (d.open) icon.classList.add("rotate-180");
+          else icon.classList.remove("rotate-180");
+        });
+      });
+
+      const sectionPara = document.getElementById("section_para");
+      let isshow = true;
+      function showtext() {
+        if (isshow) {
+          sectionPara.style.display = "none";
+          isshow = false;
+        } else {
+          sectionPara.style.display = "block";
+          isshow = true;
+        }
+      }
+
+function toggleItem(btn) {
+  
+    const content = btn.nextElementSibling;
+    const icon = btn.querySelector('.icon');
+
+  
+    if (content.classList.contains('hidden')) {
+        content.classList.remove('hidden');
+        icon.style.transform = 'rotate(180deg)';
+    } else {
+        content.classList.add('hidden');
+        icon.style.transform = 'rotate(0deg)';
+    }
+}
+
+
+    </script>
+  </body>
+</html>
+

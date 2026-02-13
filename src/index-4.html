@@ -1,0 +1,203 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/src/output.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.min.js"></script>
+  </head>
+  <body class="bg-gradient-to-t from-[#fbc2eb] to-[#a6c1ee] min-h-screen">
+    <div class="">
+      <header class="bg-white shadow-2xl">
+        <div class="max-w-7xl mx-auto flex items-center justify-between px-4 py-3">
+          <div class="flex items-center">
+            <a href="#" class="flex items-center">
+              <img
+                class="w-16"
+                src="https://media.istockphoto.com/id/985459232/photo/3d-rendering-of-a-video-reel-with-video-film-stretching-around-a-big-bucket-full-of-popcorn.webp?a=1&b=1&s=612x612&w=0&k=20&c=iSG1l5Q2BKiZhmTnSp_w2uq1eS8fgaKDKVEl2rJsPQY="
+                alt="logo"
+              />
+            </a>
+          </div>
+
+          <nav class="hidden md:flex gap-7 text-black pt-2 pl-6">
+            <a class="font-semibold text-teal-900 hover:text-teal-500 hover:translate-y-0.5" href="#">Home</a>
+            <details class="relative">
+              <summary class="flex items-center gap-2 font-medium text-teal-900 hover:text-teal-500">
+                Services
+                <svg class="w-4 h-4 service-icon ml-2 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </summary>
+              <div class="absolute bg-white shadow-lg rounded mt-2 right-0 w-48 z-50">
+                <a class="block px-4 py-2 text-sm text-gray-700 hover:bg-teal-100" href="#">Web Development</a>
+                <a class="block px-4 py-2 text-sm text-gray-700 hover:bg-teal-100" href="#">SEO</a>
+                <a class="block px-4 py-2 text-sm text-gray-700 hover:bg-teal-100" href="#">App Development</a>
+              </div>
+            </details>
+            <a href="#" class="text-teal-900 hover:text-teal-500">Contact</a>
+            <a href="#" class="text-teal-900 hover:text-teal-500">About</a>
+          </nav>
+          <div class="flex items-center gap-4">
+            <button class="hidden md:inline-block bg-teal-600 px-4 py-1.5 text-white rounded-2xl hover:bg-teal-800 hover:translate-y-1 transition duration-100">SignIn</button>
+
+            <button id="menuBtn" class="md:hidden p-2 rounded-md text-teal-900 hover:bg-gray-100">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <div
+        id="mobileMenu"
+        class="absolute top-0 -left-64 w-64 bg-white shadow-lg transition-all duration-200 z-50 md:hidden">
+        <div class="flex items-center justify-between px-4 py-3 border-b">
+          <div class="flex items-center gap-3">
+            <img
+              class="w-12"
+              src="https://media.istockphoto.com/id/985459232/photo/3d-rendering-of-a-video-reel-with-video-film-stretching-around-a-big-bucket-full-of-popcorn.webp?a=1&b=1&s=612x612&w=0&k=20&c=iSG1l5Q2BKiZhmTnSp_w2uq1eS8fgaKDKVEl2rJsPQY="
+              alt="logo"
+            />
+          </div>
+          <button id="closeMenuBtn" class="p-2 text-teal-900 hover:bg-gray-100 rounded-md">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+        <nav class="px-4 py-4 space-y-2">
+          <a class="block px-2 py-2 text-teal-900 font-medium rounded hover:bg-gray-100" href="#">Home</a>
+          <details>
+            <summary class="px-2 py-2 text-teal-900 font-medium rounded hover:bg-gray-100 list-none cursor-pointer flex items-center justify-between">
+              <span>Services</span>
+              <svg class="w-4 h-4 icon ml-2 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+              </svg>
+            </summary>
+            <div class="mt-2 pl-4 space-y-1">
+              <a class="block px-2 py-1 text-gray-700 rounded hover:bg-gray-100" href="#">Web Development</a>
+              <a class="block px-2 py-1 text-gray-700 rounded hover:bg-gray-100" href="#">SEO</a>
+              <a class="block px-2 py-1 text-gray-700 rounded hover:bg-gray-100" href="#">App Development</a>
+            </div>
+          </details>
+          <a class="block px-2 py-2 text-teal-900 font-medium rounded hover:bg-gray-100" href="#">Contact</a>
+          <a class="block px-2 py-2 text-teal-900 font-medium rounded hover:bg-gray-100" href="#">About</a>
+        </nav>
+      </div>
+
+    </div>
+
+
+
+</div>
+<div class="mx-auto w-full">
+  <div class="flex items-center justify-center gap-3 py-6">
+    <h1 class="text-center text-3xl font-bold animate-pulse">EXPLORE WITH US!</h1>
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-6 h-6 motion-safe:animate-bounce">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25 12 21m0 0-3.75-3.75M12 21V3" />
+    </svg>
+  </div>
+
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 p-8 gap-6">
+    <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+     <img class="h-44 w-full object-cover rounded-t-2xl scale-" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bW91bnRhaW5zfGVufDB8fDB8fHww">
+      <div class="p-4">
+       <h1 class="font-bold text-xl">Discover</h1>
+       <p>Explore the world with us</p>
+        <button class="bg-teal-400 px-3 py-1.5 mt-4 rounded-2xl hover:bg-teal-200 hover:translate-y-1 transition duration-300 ">Explore</button>
+      </div>
+   </div>
+
+    <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+     <img class="h-44 w-full object-cover rounded-t-2xl scale-" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bW91bnRhaW5zfGVufDB8fDB8fHww">
+      <div class="p-4">
+       <h1 class="font-bold text-xl">Discover</h1>
+       <p>Explore the world with us</p>
+        <button class="bg-teal-400 px-3 py-1.5 mt-4 rounded-2xl hover:bg-teal-200 hover:translate-y-1 transition duration-300 ">Explore</button>
+      </div>
+   </div>
+
+     <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+     <img class="h-44 w-full object-cover rounded-t-2xl scale-" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bW91bnRhaW5zfGVufDB8fDB8fHww">
+      <div class="p-4">
+       <h1 class="font-bold text-xl">Discover</h1>
+       <p>Explore the world with us</p>
+        <button class="bg-teal-400 px-3 py-1.5 mt-4 rounded-2xl hover:bg-teal-200 hover:translate-y-1 transition duration-300 ">Explore</button>
+      </div>
+   </div>
+
+       <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+     <img class="h-44 w-full object-cover rounded-t-2xl scale-" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bW91bnRhaW5zfGVufDB8fDB8fHww">
+      <div class="p-4">
+       <h1 class="font-bold text-xl">Discover</h1>
+       <p>Explore the world with us</p>
+        <button class="bg-teal-400 px-3 py-1.5 mt-4 rounded-2xl hover:bg-teal-200 hover:translate-y-1 transition duration-300 ">Explore</button>
+      </div>
+   </div>
+
+       <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+     <img class="h-44 w-full object-cover rounded-t-2xl scale-" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bW91bnRhaW5zfGVufDB8fDB8fHww">
+      <div class="p-4">
+       <h1 class="font-bold text-xl">Discover</h1>
+       <p>Explore the world with us</p>
+        <button class="bg-teal-400 px-3 py-1.5 mt-4 rounded-2xl hover:bg-teal-200 hover:translate-y-1 transition duration-300 ">Explore</button>
+      </div>
+   </div>
+
+       <div class="bg-white rounded-2xl shadow-2xl hover:translate-y-2 transition duration-200">
+     <img class="h-44 w-full object-cover rounded-t-2xl scale-" src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8bW91bnRhaW5zfGVufDB8fDB8fHww">
+      <div class="p-4">
+       <h1 class="font-bold text-xl">Discover</h1>
+       <p>Explore the world with us</p>
+        <button class="bg-teal-400 px-3 py-1.5 mt-4 rounded-2xl hover:bg-teal-200 hover:translate-y-1 transition duration-300 ">Explore</button>
+      </div>
+   </div>
+
+  </div>
+</div>
+
+<div id="accord" class="bg-teal-300 p-8">
+  <h2 class="text-2xl text-black font-bold bg-teal-200">HTML</h2>
+  <div>
+    <p>HTML is a hypertext markup language used to make the structure of a webite</p>
+  </div>
+    <h2>CSS</h2>
+  <div>
+    <p>CSS stands for cascading style sheet it is used to style </p>
+  </div>
+    <h2>JS</h2>
+  <div>
+    <p>JS stands for javascript it is used to make the website interactive</p>
+  </div>
+    <h2>JQUERY</h2>
+  <div>
+    <p>JQuery is a Javascript library ued to make the site atractive</p>
+  </div>
+</div>
+
+
+    <script>
+      $("#menuBtn").click(function () {
+        $("#mobileMenu").removeClass("-left-64").addClass("left-0");
+      });
+
+      $("#closeMenuBtn").click(function () {
+        $("#mobileMenu").removeClass("left-0").addClass("-left-64");
+      });
+
+      $('details').on('toggle', function () {
+        $(this).find('svg').toggleClass('rotate-180');
+      });
+
+      $(document).ready(function(){
+        $("#accord").accordion({
+            collapsible: true
+        });
+      });
+    </script>
+  </body>
+</html>

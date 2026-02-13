@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./output.css" />
+
+    <link rel="stylesheet" href="./jquery_ui/jquery-ui.css" />
+    <link rel="stylesheet" href="./jquery_ui/jquery-ui.structure.css" />
+    <link rel="stylesheet" href="./jquery_ui/jquery-ui.theme.css" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" crossorigin="anonymous"></script>
+    <script src="./jquery_ui/jquery-ui.js"></script>
+
+    <title>Practice</title>
+  </head>
+  <body>
+    <div class="text-center">
+      <h1 class="text-3xl mt-8">Task 1</h1>
+      <p id="para1">Hello!</p>
+      <button id="btn1" class="bg-violet-300 hover:bg-violet-200 cursor-pointer rounded-2xl p-3">Change text</button>
+    </div>
+
+    <div class="text-center">
+      <h1 class="text-3xl mt-24">Task 2</h1>
+      <div id="div1" class="bg-violet-200 w-24 h-24 ml-[430px]">
+        <p class="pt-8">This is div</p>
+      </div>
+      <button id="btn2" class="bg-violet-300 hover:bg-violet-200 cursor-pointer p-3 my-5 rounded-2xl font-bold">Hide</button>
+      <button id="btn3" class="bg-violet-300 hover:bg-violet-200 cursor-pointer p-3 my-5 rounded-2xl font-bold">Show</button>
+      <button id="btn12" class="bg-violet-300 hover:bg-violet-200 cursor-pointer p-3 my-5 rounded-2xl font-bold">Toggle</button>
+    </div>
+
+    <div class="text-center">
+      <h1 class="text-3xl mt-24">Task 3</h1>
+      <ul id="list" class="list-disc">
+        <li id="list1">Mango</li>
+        <li id="list2">Orange</li>
+        <li id="list3">Banana</li>
+        <li id="list4">Melon</li>
+      </ul>
+      <button id="btn4" class="bg-violet-300 hover:bg-violet-200 cursor-pointer p-3 my-5 rounded-2xl font-bold">Highlight</button>
+    </div>
+
+    <div class="text-center">
+      <h1 class="text-3xl mt-24">Task 4</h1>
+      <h2 id="heading2" class="cursor-pointer">This is heading 2 plz click it</h2>
+    </div>
+
+    <div class="text-center">
+      <h1 class="text-3xl mt-24">Task 5</h1>
+      <p class="para2 pt-8 max-w-md mx-auto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis explicabo sit eaque cum voluptatum optio reprehenderit ipsum repellendus odit aliquid voluptatem, praesentium unde ipsa sint fuga, beatae sapiente. Eligendi, veniam.</p>
+      <button id="btn5" class="bg-violet-300 hover:bg-violet-200 cursor-pointer p-3 my-5 rounded-2xl font-bold">Show/Hide</button>
+    </div>
+
+    <div class="text-center">
+      <h1 class="text-3xl mt-24">Task 6</h1>
+      <ul class="unord list-disc">
+        <li>Mango</li>
+        <li>Orange</li>
+        <li>Banana</li>
+      </ul>
+      <button id="btn6" class="bg-violet-300 hover:bg-violet-200 cursor-pointer p-3 my-5 rounded-2xl font-bold">Add item</button>
+      <button id="btn14" class="bg-violet-300 hover:bg-violet-200 cursor-pointer p-3 my-5 rounded-2xl font-bold">remove item</button>
+    </div>
+
+    <div class="text-center">
+      <h1 class="text-3xl mt-24">Task 7</h1>
+      <input type="text" id="input" class="bg-violet-200">
+      <div id="output"></div>
+      <button id="btn7" class="bg-violet-300 hover:bg-violet-200 cursor-pointer p-3 my-5 rounded-2xl font-bold">Add item in div</button>
+    </div>
+
+    <div class="text-center">
+      <h1 class="text-3xl mt-24">Task 8</h1>
+      <img
+        id="img1"
+        class="max-w-36 ml-[400px]"
+        src="https://images.unsplash.com/photo-1767749505538-23e71d1af2c5?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxMHx8fGVufDB8fHx8fA%3D%3D"
+      />
+      <button id="btn9" class="bg-violet-300 hover:bg-violet-200 cursor-pointer p-3 my-5 rounded-2xl font-bold">FadeOut</button>
+      <button id="btn8" class="bg-violet-300 hover:bg-violet-200 cursor-pointer p-3 my-5 rounded-2xl font-bold">FadeIn</button>
+    </div>
+
+    <div class="text-center">
+      <h1 class="text-3xl mt-24">Task 9</h1>
+      <div id="div3" class="bg-violet-200 w-24 h-24 ml-[430px]">
+        <p class="pt-8">This is div</p>
+      </div>
+    </div>
+
+    <div class="text-center">
+      <h1 class="text-3xl mt-24">Task 10</h1>
+      <div id="div4" class="bg-violet-500 w-34 h-34 ml-[430px]">
+        <div id="div5" class="bg-violet-200 w-24 h-24">
+          <p class="pt-8">This is div</p>
+        </div>
+      </div>
+      <button id="btn10" class="bg-violet-300 hover:bg-violet-200 cursor-pointer p-3 my-5 rounded-2xl font-bold">Delete</button>
+    </div>
+
+    <div class="text-center">
+      <h1 class="text-3xl mt-24">Task 11</h1>
+      <textarea id="message" placeholder="Start typing..."></textarea>
+    <div class="counter">
+        Characters: <span id="charCount">0</span>
+    </div>
+    </div>
+
+    <script>
+      $(document).ready(function () {
+        //task 1
+        $("#btn1").click(function () {
+          $("#para1").text("Hello jQuery!");
+        });
+
+        //task 2
+        $("#btn2").click(function () {
+          $("#div1").hide();
+        });
+        $("#btn3").click(function () {
+          $("#div1").show();
+        });
+        $("#btn12").click(function () {
+          $("#div1").toggle();
+        });
+
+        //task 3
+        $("#btn4").click(function () {
+          $("#list1,#list2,#list3,#list4").addClass("bg-amber-200");
+        });
+
+        //task 4
+        $("#heading2").click(function () {
+          $("#heading2").addClass("text-blue-400");
+        });
+
+        //task 5
+        $("#btn5").click(function () {
+          $(".para2").toggle().addClass('opacity-70',"ske");
+        });
+
+        //task 6
+        $("#btn6").click(function () {
+          $(".unord").append("<li>fruits</li>");
+        });
+        $("#btn14").click(function () {
+          $(".unord li:last").remove();
+        });
+
+        //task 7
+        $("#btn7").click(function () {
+          let text = $("#input").val();
+          $("#output").append(text +"<br>");
+          $("#input").val("");
+        });
+       
+
+        //task 8
+        $("#btn8").click(function () {
+          $("#img1").fadeIn(1000);
+        });
+        $("#btn9").click(function () {
+          $("#img1").fadeOut(1000);
+        });
+
+        //task 9
+        $("#div3").mouseenter(function () {
+          $("#div3").removeClass("bg-violet-200").addClass("bg-amber-200");
+        });
+        $("#div3").mouseleave(function () {
+          $("#div3").removeClass("bg-amber-200").addClass("bg-violet-200");
+        });
+
+        //task10
+        $("#btn10").click(function () {
+          $("#div4").removeClass();
+          $("#div5").addClass("ml-[430px]");
+        });
+
+        //task 11
+        $('#message').on('input', function () {
+                let count = $(this).val().length;
+                $('#charCount').text(count);
+            });
+      });
+    </script>
+  </body>
+</html>

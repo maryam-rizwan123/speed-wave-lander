@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Tailwind CSS -->
+  <link rel="stylesheet" href="./output.css" />
+
+  <link rel="stylesheet" href="./jquery_ui/jquery-ui.css" />
+  <link rel="stylesheet" href="./jquery_ui/jquery-ui.structure.css" />
+  <link rel="stylesheet" href="./jquery_ui/jquery-ui.theme.css" />
+  <script
+    src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+    crossorigin="anonymous">
+  </script>
+  <script src="./jquery_ui/jquery-ui.js"></script>
+
+  <title>Calculator</title>
+</head>
+  <body>
+
+
+    <!-- <div id="div1" class="bg-violet-500 w-60 h-60 ">
+      <p>this is div</p>
+    </div> -->
+
+    <!-- <h1>form events</h1><br>
+    <form action="" id="sform">
+      <label for="">Name</label>
+      <input class="border-2" type="email" id="sname"><br><br>
+
+      <label for="">Class</label>
+      <input class="border-2" type="text" id="sclass"><br><br>
+
+      <label for="">Country</label>
+      <select class="border-2" id="scountry">
+        <option value="pakistan">Pakistan</option>
+        <option value="canada">Canada</option>
+        <option value="Itly">Italy</option>
+        <option value="spain">Spain</option>
+        <option value="brazil">Brazil</option>
+      </select>
+      <br><br>
+      <input class="border-2 p-2 bg-violet-100" type="submit">
+    </form> -->
+
+
+
+    <!-- <h1 class="text-3xl font-bold text-pink-600 p-8">Javascript</h1>
+    <div id="box" class="bg-white p-6 rounded-lg w-96 gap-3 border-4 border-pink-700 m-4">
+    <h2 class="text-xl font-semibold mb-2">Dynamic Box</h2>
+    <p class="text-purple-600">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+    <p class="text-gray-600 font-semibold">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+    <p class="text-gray-600">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+  </div>
+  <button id="btn" class="mt-4 m-4 bg-pink-400 text-white px-4 py-2 rounded hover:bg-green-600">
+      Replace
+    </button> -->
+
+
+
+    <!-- <h1 class="text-3xl font-bold text-pink-600 p-8">Javascript</h1>
+    <div id="box" class="bg-white p-6 rounded-lg w-96 gap-3 border-4 border-pink-700 m-4">
+    <h2 class="text-xl font-semibold mb-2">Dynamic Box</h2>
+    <p class="text-purple-600">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+    <p class="text-gray-600 font-semibold">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+    <p class="text-gray-600">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+  </div>
+  <button id="btn1" class="mt-4 m-4 bg-pink-400 text-white px-4 py-2 rounded hover:bg-green-600">
+      Wrap
+    </button>
+    <button id="btn2" class="mt-4 m-4 bg-pink-400 text-white px-4 py-2 rounded hover:bg-green-600">Unwrap</button> -->
+
+
+
+        <!-- <h1 class="text-3xl font-bold text-pink-600 p-8">Javascript</h1>
+    <div id="box" class="bg-white p-6 rounded-lg w-96 gap-3 border-4 border-pink-700 m-4">
+    <h2 id="head1" class="text-xl font-semibold mb-2">Dynamic Box</h2>
+    <p class="text-purple-600">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+    <p class="text-gray-600 font-semibold">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+    <p class="text-gray-600">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+  </div>
+  <button id="btn1" class="mt-4 m-4 bg-pink-400 text-white px-4 py-2 rounded hover:bg-green-600">
+      wrapall
+    </button>
+    <button id="btn2" class="mt-4 m-4 bg-pink-400 text-white px-4 py-2 rounded hover:bg-green-600">wrapinner</button> -->
+
+
+
+
+            <h1 class="text-3xl font-bold text-pink-600 p-8">Javascript</h1>
+    <div id="box" class="bg-white p-6 rounded-lg w-96 gap-3 border-4 border-pink-700 m-4">
+    <h2 id="head1" class="text-xl font-semibold mb-2">Dynamic Box</h2>
+    <p class="text-purple-600">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+    <p class="text-gray-600 font-semibold">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+    <p class="text-gray-600">
+      Add more text, buttons, images, or anything —
+      the box will automatically grow.
+    </p>
+  </div>
+  <button id="btn1" class="mt-4 m-4 bg-pink-400 text-white px-4 py-2 rounded hover:bg-green-600">
+      width
+    </button>
+    <button id="btn2" class="mt-4 m-4 bg-pink-400 text-white px-4 py-2 rounded hover:bg-green-600">Height</button>
+
+    <script>
+
+
+
+
+
+
+
+$(document).ready(function () {
+
+  $("#btn1").click(function () {
+    console.clear();
+    let a = $("#box").width();
+    console.log("width : ",a)
+    let b = $("#box").innerWidth();
+    console.log("Innerwidth : ",b)
+    let c = $("#box").outerWidth();
+    console.log("outerwidth : ",c)
+    let d = $("#box").outerWidth(true);
+    console.log("outerwidth(true) : ",d)
+
+    })
+    $("#btn2").click(function () {
+    let a = $("#box").height();
+    console.log("height : ",a)
+    let b = $("#box").innerHeight();
+    console.log("innerHeight : ",b)
+    let c = $("#box").outerHeight();
+    console.log("outerHeight : ",c)
+    let d = $("#box").outerHeight(true);
+    console.log("outerHeight(true) : ",d)
+
+    })
+
+  // $("#btn1").click(function(){
+  //   $("#box p").wrapAll("<div></div>")
+  // })
+  // $("#btn2").click(function(){
+  //   $("#box p:first").wrapInner("<h1></h1>")
+  // })
+
+
+
+  // $("#btn1").click(function(){
+  //   $("#box p").wrap("<div></div>")
+  // })
+  // $("#btn2").click(function(){
+  //   $("#box p").unwrap()
+  // })
+
+
+  // $("#btn").click(function(){
+  //   //$("#box p:nth-child(2)").replaceWith("<h1>HELLO WELCOME TO JAVASCRIPT<h1>")
+  //     $("<p>njb bh b bb bb</p>").replaceAll("div p")
+  // })
+
+
+// $("#sname, #sclass,#scountry").focus(function(){
+//   $(this).addClass("bg-gray-200")
+// })
+// $("#sname, #sclass,#scountry").blur(function(){
+//   $(this).addClass("bg-red-100")
+// })
+// $("#scountry").change(function(){
+//   $(this).addClass("bg-yellow-100")
+// })
+// $("#sname, #sclass").select(function(){
+//   $(this).addClass("bg-yellow-700")
+// })
+// $("#sform").submit(function(){
+//   alert("sumitted")
+// })
+
+// $("body").keypress(function(){
+//   $(this).addClass("bg-violet-200")
+// })
+// $("body").keyup(function(){
+//   $(this).addClass("bg-blue-200")
+// })
+// $("body").keydown(function(){
+//   $(this).addClass("bg-blue-600")
+// })
+
+
+});
+</script>
+
+  </body>
+</html>

@@ -1,0 +1,335 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Company — Services</title>
+    <link href="/src/output.css" rel="stylesheet" />
+  </head>
+
+  <body class="bg-green-100 min-h-screen">
+
+
+    <nav class="bg-green-900 flex justify-between h-16 relative">
+      <div>
+        <h1 class="text-white text-2xl font-bold p-4">My Company</h1>
+      </div>
+
+      <div class="hidden md:block flex text-white pt-5">
+        <a href="#" class="p-4 hover:bg-green-700  transition duration-500">Home</a>
+        <a href="#" class="p-4 hover:bg-green-700 transition duration-500">Services</a>
+        <a href="#" class="p-4 hover:bg-green-700 transition duration-500">About</a>
+        <a href="#" class="p-4 hover:bg-green-700 transition duration-500">Contact</a>
+      </div>
+
+    <button id="menuBtn" class="md:hidden p-4 text-white">
+      <svg id="menuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+       <path id="iconPath" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+        d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </nav>
+
+
+  <div id="mobileMenu" class="hidden absolute top-16 left-0 w-full bg-green-100 text-black md:hidden divide-y divide-green-600 z-50">
+      <a href="#" class="block p-4 hover:bg-green-200">Home</a>
+      <a href="#" class="block p-4 hover:bg-green-200">Services</a>
+      <a href="#" class="block p-4 hover:bg-green-200">About</a>
+      <a href="#" class="block p-4 hover:bg-green-200">Contact</a>
+    </div>
+
+
+    
+
+    <section class="relative">
+      <img
+        src="https://plus.unsplash.com/premium_photo-1729068649620-5c17361782d6?w=800&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHw2fHx8ZW58MHx8fHx8"
+        class="w-full h-auto object-cover"
+      />
+      <div class="absolute flex flex-col items-center justify-center px-4 text-center inset-0">
+        <h1 class="text-3xl sm:text-4xl md:text-6xl py-4 text-white font-bold">WELCOME TO MY WEBSITE</h1>
+        <button class="btn_1 px-6 md:px-8 py-3 md:py-4 mt-6 bg-green-800 text-white rounded-2xl hover:bg-green-600 hover:translate-y-1 transition duration-500 cursor-pointer">Explore</button>
+        
+      </div>
+    </section>
+
+  
+
+    <section class="explore hidden">
+      <h1 class="text-2xl md:text-4xl font-bold text-center py-8 md:py-12">Our Services</h1>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 p-4 md:p-8">
+        <div class="bg-white rounded-2xl shadow-2xl">
+          <img
+            class="object-cover h-55 w-full"
+            src="https://plus.unsplash.com/premium_photo-1672116453000-c31b150f48ef?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8YmVhdGlmdWwlMjBwbGFjZXN8ZW58MHx8MHx8fDA%3D"
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">Swat</h1>
+            <p>Explore the world with us</p>
+            <button class="px-6 py-3 mt-8 bg-green-800 text-white rounded-2xl hover:bg-green-700 cursor-pointer">Explore</button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-2xl">
+          <img
+            class="object-cover h-55 w-full"
+            src="https://images.unsplash.com/photo-1763317577575-1454c1610d32?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGJlYXRpZnVsJTIwcGxhY2VzfGVufDB8fDB8fHww"
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">Naran</h1>
+            <p>Explore the world with us</p>
+            <button class="px-6 py-3 mt-8 bg-green-800 text-white rounded-2xl hover:bg-green-700 cursor-pointer">Explore</button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-2xl">
+          <img
+            class="object-cover h-55 w-full"
+            src="https://images.unsplash.com/photo-1550586678-f7225f03c44b?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8bXVycmVlfGVufDB8fDB8fHww"
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">Hunza</h1>
+            <p>Explore the world with us</p>
+            <button class="px-6 py-3 mt-8 bg-green-800 text-white rounded-2xl hover:bg-green-700 cursor-pointer">Explore</button>
+          </div>
+        </div>
+        
+      </div>
+          <section class="explore_2 hidden">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 p-4 md:p-8">
+        <div class="bg-white rounded-2xl shadow-2xl">
+          <img
+            class="object-cover h-55 w-full"
+            src="https://images.unsplash.com/photo-1583781794690-512938cc57bf?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8bXVycmVlfGVufDB8fDB8fHww"
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">Nathia Gali</h1>
+            <p>Explore the world with us</p>
+            <button class="px-6 py-3 mt-8 bg-green-800 text-white rounded-2xl hover:bg-green-700 cursor-pointer">Explore</button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-2xl">
+          <img
+            class="object-cover h-55 w-full"
+            src="https://images.unsplash.com/photo-1637618477709-8b7e6659e6bb?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NDd8fG11cnJlZXxlbnwwfHwwfHx8MA%3D%3D"
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">Kashmir</h1>
+            <p>Explore the world with us</p>
+            <button class="px-6 py-3 mt-8 bg-green-800 text-white rounded-2xl hover:bg-green-700 cursor-pointer">Explore</button>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-2xl">
+          <img
+            class="object-cover h-55 w-full"
+            src="https://images.unsplash.com/photo-1637679859838-f146ff0c9e81?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NzJ8fG11cnJlZXxlbnwwfHwwfHx8MA%3D%3D"
+          />
+          <div class="p-4">
+            <h1 class="font-bold text-xl">Patriata</h1>
+            <p>Explore the world with us</p>
+            <button class="px-6 py-3 mt-8 bg-green-800 text-white rounded-2xl hover:bg-green-700 cursor-pointer">Explore</button>
+          </div>
+        </div>
+        
+      </div>
+  
+    </section>
+      <div class="text-center pb-8">
+          <button class="btn_3 px-6 md:px-8 py-3 md:py-4 mt-6 bg-white border-2 border-green-900 text-green-900 rounded-2xl hover:bg-green-300 hover:translate-y-1 transition duration-500 cursor-pointer">Show All</button>
+        </div>
+    </section>
+
+    
+
+    
+
+
+    <section class="bg-white md:h-98">
+      <div class="flex flex-col md:flex-row p-6 md:p-8 gap-8">
+        <div class="md:w-1/2">
+          <h1 class="text-2xl md:text-3xl font-bold">About Us</h1>
+          <div class="mt-6 md:mt-10 text-base md:text-lg">
+            <p>Wego is a leading global travel metasearch engine and online marketplace. We let you compare flights, hotels, and travel deals from hundreds of airlines and online travel agencies (OTAs) in one place. Recognized as a top-rated flight app, Wego is also the most downloaded travel app for flight search and booking in the Middle East and North Africa (MENA).</p>
+            <p class="para_2 mt-4 hidden">Wego is the #1 most downloaded travel app in MENA. It holds top ratings, 4.7★ on the App Store, 4.6★ on Google Play, and an "Excellent" 4.5★ on Trustpilot, and has earned multiple awards, including Golden App of the Year (2025) and Middle East's Best Flight Comparison Website (2024).</p>
+          </div>
+          <button class="btn_2 px-6 md:px-8 py-3 md:py-4 mt-6 bg-green-800 text-white rounded-2xl hover:bg-green-600 hover:translate-y-1 transition duration-500 cursor-pointer">Read more</button>
+        </div>
+        <div class="md:w-1/2 flex justify-center">
+          <img
+            class="object-cover rounded-2xl h-44 md:h-80 w-full max-w-md"
+            src="https://images.unsplash.com/photo-1769544513344-219557efdd99?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxmZWF0dXJlZC1waG90b3MtZmVlZHwxNHx8fGVufDB8fHx8fA%3D%3D"
+          />
+        </div>
+      </div>
+    </section>
+
+
+    
+     <div class="flex justify-center items-center bg-green-100 text-white  p-10">
+    <div class="w-[70%] space-y-2">
+        <div class="rounded-lg overflow-hidden">
+            <button class="w-full p-6 font-bold bg-green-900 flex justify-between items-center" onclick="toggleItem(this)">
+                <h1>App Development</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 transition-transform icon">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+            <div class="content hidden bg-green-200 p-8 text-xl text-white">
+                <p>Building software programs specifically designed to run on mobile devices like iPhones and Androids.</p>
+            </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden">
+            <button class="w-full p-6 font-bold bg-green-900 flex justify-between items-center" onclick="toggleItem(this)">
+                <h1>Web Development</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 transition-transform icon">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+            <div class="content hidden bg-green-200 p-8 text-lg">
+                <p>The "under-the-hood" coding and programming that makes a website function and stay online.</p>
+            </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden">
+            <button class="w-full p-6 font-bold bg-green-900 flex justify-between items-center" onclick="toggleItem(this)">
+                <h1>SEO</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 transition-transform icon">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+            <div class="content hidden bg-green-200 p-8 text-lg">
+                <p>Optimizing your website so that it appears higher in Google search results when people look for your services.</p>
+            </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden">
+            <button class="w-full p-6 font-bold bg-green-900 flex justify-between items-center" onclick="toggleItem(this)">
+                <h1>Web Design</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 transition-transform icon">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+            <div class="content hidden bg-green-200 p-8 text-lg">
+                <p>The creative process of planning how a website looks, including its layout, colors, and user experience.</p>
+            </div>
+        </div>
+
+        <div class="rounded-lg overflow-hidden">
+            <button class="w-full p-6 font-bold bg-green-900 flex justify-between items-center" onclick="toggleItem(this)">
+                <h1>Amazon</h1>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 transition-transform icon">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+            </button>
+            <div class="content hidden bg-green-200 p-8 text-lg">
+                <p>A massive global platform used for e-commerce, cloud computing, and digital streaming.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+
+    <script>
+
+      let menuBtn = document.getElementById("menuBtn");
+      let mobileMenu = document.getElementById("mobileMenu");
+      let iconPath = document.getElementById("iconPath");
+      let menuIcon = document.getElementById("menuIcon");
+
+      menuBtn.onclick = function () {
+      mobileMenu.classList.toggle("hidden");
+      menuIcon.classList.add("rotate-180","duration-500", "opacity-50");
+
+      setTimeout(() => {
+      if (mobileMenu.classList.contains("hidden")) 
+      {
+        iconPath.setAttribute("d", "M4 6h16M4 12h16M4 18h16");
+      } 
+      else 
+      {
+      iconPath.setAttribute("d", "M6 18L18 6M6 6l12 12");
+      }
+       menuIcon.classList.remove("rotate-180", "opacity-50");
+       }, 150);
+   };
+
+      document.onclick = function (e) {
+      if (
+         !menuBtn.contains(e.target) &&
+         !mobileMenu.contains(e.target)
+      ) {
+         mobileMenu.classList.add("hidden");
+         iconPath.setAttribute("d", "M4 6h16M4 12h16M4 18h16");
+  }
+};
+
+
+
+
+      let btn1 = document.querySelector(".btn_1");
+      let exp = document.querySelector(".explore");
+      let click = true;
+      btn1.addEventListener("click", () => {
+        if (click) {
+          exp.classList.remove("hidden");
+          click = false;
+        } 
+        else {
+          exp.classList.add("hidden");
+          click = true;
+        }
+      });
+
+      let btn2 = document.querySelector(".btn_2");
+      let para2 = document.querySelector(".para_2");
+      let clicked = true;
+      btn2.addEventListener("click", () => {
+        if (clicked) {
+          para2.classList.remove("hidden");
+          btn2.textContent = "Read less";
+          clicked = false;
+        } 
+        else {
+          para2.classList.add("hidden");
+          clicked = true;
+        }
+      });
+
+      let btn3 = document.querySelector(".btn_3");
+      let explore2 = document.querySelector(".explore_2");
+      let clicked3 = true;
+      btn3.addEventListener("click", () => {
+        if (clicked3) {
+          explore2.classList.remove("hidden");
+          btn3.textContent = "Show less";
+          clicked3 = false;
+        } 
+        else {
+          explore2.classList.add("hidden");
+          clicked3 = true;
+        }
+      });
+
+
+
+    function toggleItem(btn) {
+    const content = btn.nextElementSibling;
+    const icon = btn.querySelector('.icon');
+    
+    if (content.classList.contains('hidden')) {
+        content.classList.remove('hidden');
+        icon.style.transform = 'rotate(180deg)';
+    } 
+    else {
+        content.classList.add('hidden');
+        icon.style.transform = 'rotate(0deg)';
+    }
+}
+    </script>
+  </body>
+</html>
